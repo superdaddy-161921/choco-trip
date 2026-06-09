@@ -1,0 +1,186 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#ffffff"><meta name="color-scheme" content="light"><title>초코파이 · 대천 여행 안내</title><style>
+:root{
+ color-scheme:light;
+ --bg:#FFFFFF; --surface:#F7F9FA; --ink:#1A2B33; --soft:#5B6B72;
+ --accent:#1F93B6; --accent-d:#1A6E89; --accent2:#E8825F; --line:#E6EBED;
+}
+*{box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;overflow-x:hidden;}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.62;
+ font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Malgun Gothic","맑은 고딕",system-ui,sans-serif;
+ letter-spacing:-.2px;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased;}
+img,svg{max-width:100%;}
+.wrap{max-width:720px;margin:0 auto;padding:0 clamp(18px,5vw,26px) 80px;}
+a{color:inherit;}
+.overline{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);}
+.c-acc{color:var(--accent-d);}
+
+/* cover */
+.cover{padding:56px 0 34px;border-bottom:1px solid var(--line);}
+.cover h1{font-size:clamp(34px,11vw,46px);font-weight:300;letter-spacing:-.035em;margin:14px 0 0;line-height:1.04;color:var(--ink);}
+.cover .sub{font-size:clamp(17px,4.6vw,19px);font-weight:500;color:var(--accent-d);margin-top:10px;letter-spacing:-.02em;}
+.rule{width:46px;height:3px;background:var(--accent2);border-radius:2px;margin:26px 0;}
+.meta div{padding:4px 0;font-size:15px;}
+.meta .k{display:inline-block;width:58px;color:var(--soft);font-size:12px;font-weight:700;letter-spacing:.05em;}
+
+/* sections */
+section{padding-top:54px;}
+.sec h2{font-size:clamp(23px,6.4vw,27px);font-weight:300;letter-spacing:-.03em;margin:8px 0 0;color:var(--ink);}
+.lead{color:var(--soft);font-size:15px;margin-top:16px;line-height:1.7;}
+.lead b{color:var(--ink);font-weight:700;}
+
+/* concept tip box */
+.concept{background:var(--surface);border:1px solid var(--line);border-radius:14px;
+ padding:22px 24px;margin:26px 0 8px;}
+.concept .overline{display:block;margin-bottom:15px;padding-bottom:13px;border-bottom:1px solid var(--line);
+ color:var(--ink);font-size:14px;font-weight:800;letter-spacing:-.2px;text-transform:none;}
+.concept ul{list-style:none;margin:0;padding:0;}
+.concept li{padding-left:18px;position:relative;margin-bottom:13px;font-size:15px;line-height:1.6;}
+.concept li:last-child{margin-bottom:0;}
+.concept li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:2px;border-radius:2px;background:var(--accent2);}
+.concept b{font-weight:700;color:var(--ink);}
+
+/* timeline */
+.day{margin-top:34px;}
+.day-h{display:flex;align-items:center;gap:10px;margin-bottom:18px;}
+.day-h .d{font-size:21px;font-weight:700;letter-spacing:-.01em;white-space:nowrap;}
+.day-h .dd{font-size:13px;color:var(--soft);white-space:nowrap;}
+.day-h .bar{flex:1;height:1px;background:var(--line);}
+.tl{display:grid;grid-template-columns:86px 22px 1fr;column-gap:14px;}
+.tl-t{font-size:12.5px;font-weight:700;color:var(--accent-d);padding-top:1px;white-space:nowrap;}
+.tl-track{position:relative;}
+.tl-track:before{content:"";position:absolute;left:9px;top:3px;bottom:-22px;width:2px;background:var(--line);}
+.tl.last .tl-track:before{display:none;}
+.tl-dot{position:absolute;left:3px;top:3px;width:13px;height:13px;border-radius:50%;background:#fff;border:2.5px solid var(--accent);}
+.tl-b{padding-bottom:22px;}
+.tl.last .tl-b{padding-bottom:0;}
+.tl-act{font-size:16px;font-weight:600;color:var(--ink);}
+.tl-d{font-size:13.5px;color:var(--soft);margin-top:4px;line-height:1.6;}
+.mprow{display:flex;flex-wrap:wrap;gap:7px;margin-top:9px;}
+.mp{display:inline-flex;align-items:center;gap:4px;background:#E6F2F6;color:var(--accent-d);
+ font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;text-decoration:none;white-space:nowrap;}
+.mp svg{margin-top:0;}
+
+/* cards */
+.cards{display:grid;grid-template-columns:1fr;gap:14px;margin-top:30px;}
+.card{background:var(--surface);border-radius:16px;padding:18px 20px;}
+.card .overline{display:block;margin-bottom:13px;}
+.card ul{list-style:none;margin:0;padding:0;}
+.card li{font-size:13.5px;color:var(--soft);margin-bottom:10px;line-height:1.55;}
+.card li:last-child{margin-bottom:0;}
+.card li b{color:var(--ink);font-weight:700;}
+.lk{color:var(--accent-d);text-decoration:none;font-weight:600;border-bottom:1px solid rgba(31,147,182,.32);}
+
+/* appendix */
+.grp{margin-top:32px;}
+.grp-h{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-d);
+ padding-bottom:11px;border-bottom:2px solid var(--line);}
+.pl{display:flex;gap:13px;align-items:flex-start;padding:15px 0;border-bottom:1px solid var(--line);}
+.pl:last-child{border-bottom:none;}
+.pic{flex:0 0 34px;width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;}
+.pic .ic{width:20px;height:20px;}
+.pic-sea,.pic-food,.pic-neutral{background:#EFF1F2;color:#5B6B72;}
+.pm{flex:1;min-width:0;}
+.ptop{display:block;}
+.pn{color:var(--accent-d);text-decoration:none;font-weight:700;font-size:15.5px;}
+.pn svg{margin-left:4px;vertical-align:-1px;}
+.pd{font-size:13.5px;color:var(--soft);margin-top:4px;line-height:1.6;}
+
+/* tags */
+.tag{display:inline-flex;align-items:center;height:23px;padding:0 9px;border-radius:7px;
+ font-size:11.5px;font-weight:700;letter-spacing:-.1px;margin-left:8px;vertical-align:middle;white-space:nowrap;}
+.tag-sea,.tag-food,.tag-neutral{background:#EFF1F2;color:#4A5860;}
+
+.subnote{font-size:12.5px;color:var(--soft);margin-top:14px;line-height:1.6;}
+.endnote{margin-top:44px;padding-top:20px;border-top:1px solid var(--line);font-size:12px;color:var(--soft);line-height:1.7;}
+@media(max-width:380px){
+ .tl{grid-template-columns:70px 20px 1fr;column-gap:10px;}
+ .tl-t{font-size:12px;}
+ .pic{flex-basis:30px;width:30px;height:30px;}
+ .pic .ic{width:18px;height:18px;}
+}
+@media(min-width:620px){.cards{grid-template-columns:1fr 1fr 1fr;}}
+@media(min-width:980px){.wrap{max-width:760px;}}
+</style></head><body><div class="wrap">
+
+  <header class="cover">
+    <span class="overline c-acc">Group Trip · 2026 No.1</span>
+    <h1>초코파이</h1>
+    <div class="sub">대천 바다, 1박 2일</div>
+    <div class="rule"></div>
+    <div class="meta">
+      <div><span class="k">일정</span>2026. 6. 13 토 — 6. 14 일</div>
+      <div><span class="k">숙소</span>한화리조트 대천 파로스 · 객실 3</div>
+      <div><span class="k">인원</span>5가족 · 어른 10 · 아이 8 (지민 임신 중)</div>
+    </div>
+  </header>
+
+  <section class="sec">
+    <span class="overline c-acc">01 — Itinerary</span>
+    <h2>여행 개요와 일정</h2>
+    <p class="lead">점심은 각자 해결 후 합류하고, 전 인원이 모이는 시점은 토요일 저녁입니다.
+      해수욕장 개장 전이라 본격 물놀이 대신 해변 산책과 리조트 시간을 중심으로, 임산부·영유아를 배려해 여유롭게 구성했습니다.</p>
+
+    <div class="concept">
+      <span class="overline">이번 여행 컨셉</span>
+      <ul>
+        <li>점심은 <b>각자 해결</b> 후 합류 — <b>전 인원 집결은 토요일 저녁</b> (수미 장거리, 훈상 퇴근 후 밤 합류)</li>
+        <li>저녁은 <b>마트 장보기 + 객실 술자리</b> (조리 편한 안주·배달) — 아이들 재우고 어른들 시간</li>
+        <li>객실에 <b>인덕션·냉장고·전기포트·공용 전자레인지</b> 구비 — 다음날 아침거리도 함께 사두어 객실에서 간단히 (회비 절약)</li>
+        <li>대천해수욕장 <b>개장은 7월 4일</b> — 본격 해수욕 대신 모래놀이·산책과 리조트 실내시설로 대체</li>
+      </ul>
+    </div>
+
+    <div class="day">
+      <div class="day-h"><span class="d">Day 1</span><span class="dd">6월 13일 · 토요일</span><span class="bar"></span></div>
+      <div class="tl"><div class="tl-t">낮 (각자)</div><div class="tl-track"><span class="tl-dot"></span></div><div class="tl-b"><div class="tl-act">점심 각자 해결 · 출발</div><div class="tl-d">과천팀 약 2시간 · 전주팀 약 1시간 20분 · 부산팀 약 3.5~4시간 · 도착 순서대로 체크인</div></div></div>
+<div class="tl"><div class="tl-t">14:00–15:00</div><div class="tl-track"><span class="tl-dot"></span></div><div class="tl-b"><div class="tl-act">먼저 도착한 가족 체크인</div><div class="tl-d">키오스크 14시 / 대면 15시 · 짐 풀고 객실 정리</div><div class="mprow"><a class="mp" href="https://map.naver.com/p/search/%ED%95%9C%ED%99%94%EB%A6%AC%EC%A1%B0%ED%8A%B8%20%EB%8C%80%EC%B2%9C%20%ED%8C%8C%EB%A1%9C%EC%8A%A4" target="_blank" rel="noopener">한화 파로스<svg viewBox="0 0 12 12" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.4 8.6L8.6 3.4"/><path d="M4.7 3.4H8.6V7.3"/></svg></a></div></div></div>
+<div class="tl"><div class="tl-t">15:00–17:30</div><div class="tl-track"><span class="tl-dot"></span></div><div class="tl-b"><div class="tl-act">일찍 온 가족 자유 일정<span class="tag tag-neutral">선택</span></div><div class="tl-d">해변 모래놀이·산책 / 스카이바이크(2~4인 2.6~3만 원) / 대형 카페 · 임산부·아이는 무리 없이</div><div class="mprow"><a class="mp" href="https://map.naver.com/p/search/%EB%8C%80%EC%B2%9C%20%EC%8A%A4%EC%B9%B4%EC%9D%B4%EB%B0%94%EC%9D%B4%ED%81%AC" target="_blank" rel="noopener">스카이바이크<svg viewBox="0 0 12 12" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.4 8.6L8.6 3.4"/><path d="M4.7 3.4H8.6V7.3"/></svg></a></div></div></div>
+<div class="tl"><div class="tl-t">17:30–18:30</div><div class="tl-track"><span class="tl-dot"></span></div><div class="tl-b"><div class="tl-act">마트 장보기</div><div class="tl-d"><b>안주거리 + 다음날 아침거리</b> 함께 구매 · 가장 가까운 하나로마트 이용</div><div class="mprow"><a class="mp" href="https://map.naver.com/p/search/%EB%B3%B4%EB%A0%B9%20%ED%95%98%EB%82%98%EB%A1%9C%EB%A7%88%ED%8A%B8%20%EB%8C%80%EC%B2%9C" target="_blank" rel="noopener">하나로마트<svg viewBox="0 0 12 12" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.4 8.6L8.6 3.4"/><path d="M4.7 3.4H8.6V7.3"/></svg></a></div></div></div>
+<div class="tl"><div class="tl-t">18:30–20:00</div><div class="tl-track"><span class="tl-dot"></span></div><div class="tl-b"><div class="tl-act">전 인원 합류 · 저녁</div><div class="tl-d">수미(부산) 도착 → 다 모임 · 객실 배달 또는 간단 조리(인덕션) · 아이들 먼저 챙겨 먹이기</div></div></div>
+<div class="tl"><div class="tl-t">20:00–21:00</div><div class="tl-track"><span class="tl-dot"></span></div><div class="tl-b"><div class="tl-act">아이들 재우기 · 리조트 오락</div><div class="tl-d">락볼링·비비탄 사격·탁구로 에너지 빼고 취침 · 훈상 퇴근 후 이 무렵 합류</div></div></div>
+<div class="tl last"><div class="tl-t">21:00–</div><div class="tl-track"><span class="tl-dot"></span></div><div class="tl-b"><div class="tl-act">어른들 술자리</div><div class="tl-d">조리 편한 안주(전·라면·골뱅이·과일) + 배달 + 술 · 객실에서 편하게 동창 회포</div></div></div>
+    </div>
+    <div class="day">
+      <div class="day-h"><span class="d">Day 2</span><span class="dd">6월 14일 · 일요일</span><span class="bar"></span></div>
+      <div class="tl"><div class="tl-t">08:00–09:30</div><div class="tl-track"><span class="tl-dot"></span></div><div class="tl-b"><div class="tl-act">객실에서 간단 아침</div><div class="tl-d">전날 사둔 재료로 인덕션·전자레인지 활용 · 국·즉석밥·빵·계란 등 간단히 · 회비 절약</div></div></div>
+<div class="tl"><div class="tl-t">09:30–11:00</div><div class="tl-track"><span class="tl-dot"></span></div><div class="tl-b"><div class="tl-act">짐 정리 · 체크아웃</div><div class="tl-d">체크아웃 11시 · 차량 5대 → 주차장 협소 가능, 여유 있게</div></div></div>
+<div class="tl"><div class="tl-t">11:00–12:30</div><div class="tl-track"><span class="tl-dot"></span></div><div class="tl-b"><div class="tl-act">죽도 상화원 산책</div><div class="tl-d">토·일 개방 · 정원/회랑 산책 5,000~7,000원(30인↑ 단체할인) · <b>대안</b> 보령석탄박물관(실내·아이 체험, 우천·임산부에 더 편함)</div><div class="mprow"><a class="mp" href="https://map.naver.com/p/search/%EB%B3%B4%EB%A0%B9%20%EC%A3%BD%EB%8F%84%20%EC%83%81%ED%99%94%EC%9B%90" target="_blank" rel="noopener">죽도 상화원<svg viewBox="0 0 12 12" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.4 8.6L8.6 3.4"/><path d="M4.7 3.4H8.6V7.3"/></svg></a><a class="mp" href="https://map.naver.com/p/search/%EB%B3%B4%EB%A0%B9%EC%84%9D%ED%83%84%EB%B0%95%EB%AC%BC%EA%B4%80" target="_blank" rel="noopener">보령석탄박물관<svg viewBox="0 0 12 12" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.4 8.6L8.6 3.4"/><path d="M4.7 3.4H8.6V7.3"/></svg></a></div></div></div>
+<div class="tl last"><div class="tl-t">12:30–</div><div class="tl-track"><span class="tl-dot"></span></div><div class="tl-b"><div class="tl-act">점심 후 해산</div><div class="tl-d">부산·전주 장거리팀 고려해 이른 오후 마무리</div></div></div>
+    </div>
+
+    
+<div class="cards">
+  <div class="card"><span class="overline c-acc">장보기 · 배달</span><ul>
+    <li><a class="lk" href="https://map.naver.com/p/search/%EB%B3%B4%EB%A0%B9%20%ED%95%98%EB%82%98%EB%A1%9C%EB%A7%88%ED%8A%B8%20%EB%8C%80%EC%B2%9C" target="_blank" rel="noopener">하나로마트 대천농협 해수욕장점</a> · 머드로 111, 가장 가까움</li>
+    <li><a class="lk" href="https://map.naver.com/p/search/%EA%B5%BF%EB%A7%88%ED%8A%B8%20%EB%8C%80%EC%B2%9C%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5%EC%A0%90" target="_blank" rel="noopener">굿마트 대천해수욕장점</a> · 041-932-2003</li>
+    <li><a class="lk" href="https://map.naver.com/p/search/%EC%9D%B4%EB%A7%88%ED%8A%B8%20%EB%B3%B4%EB%A0%B9%EC%A0%90" target="_blank" rel="noopener">이마트 보령점</a> · 대천역 도보 3분</li>
+    <li><a class="lk" href="https://map.naver.com/p/search/%ED%99%88%ED%94%8C%EB%9F%AC%EC%8A%A4%20%EB%B3%B4%EB%A0%B9%EC%A0%90" target="_blank" rel="noopener">홈플러스 보령점</a> · 대용량 장보기</li>
+    <li>배달앱 — 치킨·족발·곱창 등 야식</li></ul></div>
+  <div class="card"><span class="overline c-acc">예약 · 문의</span><ul>
+    <li><a class="lk" href="https://map.naver.com/p/search/%ED%95%9C%ED%99%94%EB%A6%AC%EC%A1%B0%ED%8A%B8%20%EB%8C%80%EC%B2%9C%20%ED%8C%8C%EB%A1%9C%EC%8A%A4" target="_blank" rel="noopener">한화 대천 파로스</a> · <b>041-931-5500</b></li>
+    <li><a class="lk" href="https://map.naver.com/p/search/%EB%8C%80%EC%B2%9C%20%EC%8A%A4%EC%B9%B4%EC%9D%B4%EB%B0%94%EC%9D%B4%ED%81%AC" target="_blank" rel="noopener">대천 스카이바이크</a> · 041-931-1180</li>
+    <li><a class="lk" href="https://map.naver.com/p/search/%EB%B3%B4%EB%A0%B9%20%EC%A3%BD%EB%8F%84%20%EC%83%81%ED%99%94%EC%9B%90" target="_blank" rel="noopener">죽도 상화원</a> · 041-933-4750</li></ul></div>
+  <div class="card"><span class="overline c-acc">회비 · 개인</span><ul>
+    <li><b>회비</b> — 숙박·장보기·배달·입장료·스카이바이크</li>
+    <li><b>개인</b> — 각자 점심·기념품·카페</li>
+    <li>알뜰하게 아껴 연말 2차 여행 재원 마련</li></ul></div>
+</div>
+
+  </section>
+
+  <section class="sec">
+    <span class="overline c-acc">02 — Guide</span>
+    <h2>맛집 · 카페 · 명소</h2>
+    <p class="lead"><b>업체명을 누르면 네이버 지도로 연결됩니다.</b> 요금·운영시간은 변동될 수 있어 방문 전 확인을 권합니다.</p>
+    <div class="grp"><div class="grp-h">맛집 — 조개구이 · 회 (단체·회식)</div><div class="pl"><span class="pic pic-food"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5C7 5 3.5 8.5 3.5 13h17C20.5 8.5 17 5 12 5Z"/><path d="M7.6 13l1.2-6.3M12 13V5.2M16.4 13l-1.2-6.3"/></svg></span><div class="pm"><div class="ptop"><a class="pn" href="https://map.naver.com/p/search/%EB%B3%B4%EB%A0%B9%20%EB%8C%80%EC%B2%9C%ED%9A%9F%EC%A7%91" target="_blank" rel="noopener">대천횟집<svg viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.4 8.6L8.6 3.4"/><path d="M4.7 3.4H8.6V7.3"/></svg></a><span class="tag tag-food">단체</span></div><div class="pd">조개구이 무한리필 시 회·멍게·낙지탕탕이·부침개 기본. 1·2층 넓어 단체 좋음</div></div></div><div class="pl"><span class="pic pic-food"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5C7 5 3.5 8.5 3.5 13h17C20.5 8.5 17 5 12 5Z"/><path d="M7.6 13l1.2-6.3M12 13V5.2M16.4 13l-1.2-6.3"/></svg></span><div class="pm"><div class="ptop"><a class="pn" href="https://map.naver.com/p/search/%EB%B3%B4%EB%A0%B9%20%EB%8C%80%EC%B2%9C%20%EC%B2%9C%EC%A7%80%ED%9A%9F%EC%A7%91" target="_blank" rel="noopener">천지횟집<svg viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.4 8.6L8.6 3.4"/><path d="M4.7 3.4H8.6V7.3"/></svg></a><span class="tag tag-food">단체</span></div><div class="pd">회+조개구이 동시, 조개 무한리필·해물칼국수. 가족 만족도 높음</div></div></div><div class="pl"><span class="pic pic-sea"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5C7 5 3.5 8.5 3.5 13h17C20.5 8.5 17 5 12 5Z"/><path d="M7.6 13l1.2-6.3M12 13V5.2M16.4 13l-1.2-6.3"/></svg></span><div class="pm"><div class="ptop"><a class="pn" href="https://map.naver.com/p/search/%EB%8C%80%EC%B2%9C%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5%20%EC%B2%AD%ED%95%B4%ED%9A%8C%EC%A1%B0%EA%B0%9C%EA%B5%AC%EC%9D%B4" target="_blank" rel="noopener">청해회 & 조개구이<svg viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.4 8.6L8.6 3.4"/><path d="M4.7 3.4H8.6V7.3"/></svg></a><span class="tag tag-sea">오션뷰</span></div><div class="pd">2층 통유리 오션뷰, 숙성회 코스·조개 무한리필·회덮밥</div></div></div><div class="pl"><span class="pic pic-food"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5C7 5 3.5 8.5 3.5 13h17C20.5 8.5 17 5 12 5Z"/><path d="M7.6 13l1.2-6.3M12 13V5.2M16.4 13l-1.2-6.3"/></svg></span><div class="pm"><div class="ptop"><a class="pn" href="https://map.naver.com/p/search/%EB%8C%80%EC%B2%9C%20%EC%A1%B0%EA%B0%9C%EC%82%AC%EB%9E%91%ED%9A%8C%EC%82%AC%EB%9E%91" target="_blank" rel="noopener">조개사랑 회사랑<svg viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.4 8.6L8.6 3.4"/><path d="M4.7 3.4H8.6V7.3"/></svg></a><span class="tag tag-food">단체</span></div><div class="pd">조개구이만 시켜도 회 제공, 세트 주문 시 삼겹살 무한리필</div></div></div><div class="pl"><span class="pic pic-food"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5C7 5 3.5 8.5 3.5 13h17C20.5 8.5 17 5 12 5Z"/><path d="M7.6 13l1.2-6.3M12 13V5.2M16.4 13l-1.2-6.3"/></svg></span><div class="pm"><div class="ptop"><a class="pn" href="https://map.naver.com/p/search/%EB%91%90%EB%B0%9C%ED%9A%9F%EC%A7%91%20%EB%8C%80%EC%B2%9C%EC%A0%90" target="_blank" rel="noopener">두발횟집 대천점<svg viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.4 8.6L8.6 3.4"/><path d="M4.7 3.4H8.6V7.3"/></svg></a><span class="tag tag-food">단체</span></div><div class="pd">후문 전용 주차장, 가족·지인 모임에 적합</div></div></div></div>
+<div class="grp"><div class="grp-h">맛집 — 식사류 (아이 동반)</div><div class="pl"><span class="pic pic-neutral"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11h17a8.5 8.5 0 0 1-17 0Z"/><path d="M9 6.3q1-2 2 0M13 6.3q1-2 2 0"/></svg></span><div class="pm"><div class="ptop"><a class="pn" href="https://map.naver.com/p/search/%EB%8C%80%EC%B2%9C%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5%20%EB%AF%BC%EC%86%8D%EC%B4%8C%EC%B9%BC%EA%B5%AD%EC%88%98" target="_blank" rel="noopener">민속촌칼국수<svg viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.4 8.6L8.6 3.4"/><path d="M4.7 3.4H8.6V7.3"/></svg></a><span class="tag tag-neutral">아이</span></div><div class="pd">바지락칼국수·김치/고기만두. 해변 중앙, 아이와 무난</div></div></div><div class="pl"><span class="pic pic-neutral"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11h17a8.5 8.5 0 0 1-17 0Z"/><path d="M9 6.3q1-2 2 0M13 6.3q1-2 2 0"/></svg></span><div class="pm"><div class="ptop"><a class="pn" href="https://map.naver.com/p/search/%EB%8C%80%EC%B2%9C%20%EC%97%AC%EC%88%98%EC%96%B4%EB%9E%8C" target="_blank" rel="noopener">여수어람 외<svg viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.4 8.6L8.6 3.4"/><path d="M4.7 3.4H8.6V7.3"/></svg></a><span class="tag tag-neutral">아이</span></div><div class="pd">회덮밥·해물탕·생선구이 등 식사류 다양 → 회 못 먹는 아이용</div></div></div></div>
+<p class="subnote">주말·피크엔 만석이 잦아 단체석 예약 권장. 한산한 시간은 오전 11시대 / 오후 4~5시대. 아기의자·홀 좌석 미리 요청.</p>
+<div class="grp"><div class="grp-h">대형 카페</div><div class="pl"><span class="pic pic-sea"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8.5h11v4.5a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4Z"/><path d="M16 9.5h1.8a2 2 0 0 1 0 4H16"/><path d="M8 5q.8-1.5 0-3M11.5 5q.8-1.5 0-3"/></svg></span><div class="pm"><div class="ptop"><a class="pn" href="https://map.naver.com/p/search/%EB%B3%B4%EB%A0%B9%EC%88%98%ED%98%91%20%EB%B0%94%EB%8B%A4%EB%93%AC" target="_blank" rel="noopener">바다듬 루프탑<svg viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.4 8.6L8.6 3.4"/><path d="M4.7 3.4H8.6V7.3"/></svg></a><span class="tag tag-sea">오션뷰</span></div><div class="pd">대천항·보령수협 건물, 오션뷰 루프탑. 베이커리·시그니처 라떼</div></div></div><div class="pl"><span class="pic pic-sea"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8.5h11v4.5a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4Z"/><path d="M16 9.5h1.8a2 2 0 0 1 0 4H16"/><path d="M8 5q.8-1.5 0-3M11.5 5q.8-1.5 0-3"/></svg></span><div class="pm"><div class="ptop"><a class="pn" href="https://map.naver.com/p/search/%EB%8C%80%EC%B2%9C%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5%20%EC%BD%94%EB%9E%84%EC%BB%A4%ED%94%BC" target="_blank" rel="noopener">코랄커피<svg viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.4 8.6L8.6 3.4"/><path d="M4.7 3.4H8.6V7.3"/></svg></a><span class="tag tag-sea">해변가</span></div><div class="pd">대천해수욕장 해변가, 접근성 최고. 코코넛 음료 등</div></div></div><div class="pl"><span class="pic pic-neutral"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8.5h11v4.5a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4Z"/><path d="M16 9.5h1.8a2 2 0 0 1 0 4H16"/><path d="M8 5q.8-1.5 0-3M11.5 5q.8-1.5 0-3"/></svg></span><div class="pm"><div class="ptop"><a class="pn" href="https://map.naver.com/p/search/%EB%B3%B4%EB%A0%B9%20%EC%9A%B0%EC%9C%A0%EC%B0%BD%EA%B3%A0%20%EC%B9%B4%ED%8E%98" target="_blank" rel="noopener">우유창고<svg viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.4 8.6L8.6 3.4"/><path d="M4.7 3.4H8.6V7.3"/></svg></a><span class="tag tag-neutral">아이</span></div><div class="pd">우유음료·아이스크림, 귀여운 포토존, 우유목장 체험 → 아이들 좋아함</div></div></div><div class="pl"><span class="pic pic-sea"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8.5h11v4.5a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4Z"/><path d="M16 9.5h1.8a2 2 0 0 1 0 4H16"/><path d="M8 5q.8-1.5 0-3M11.5 5q.8-1.5 0-3"/></svg></span><div class="pm"><div class="ptop"><a class="pn" href="https://map.naver.com/p/search/%EB%B3%B4%EB%A0%B9%20%EA%B0%B1%EC%8A%A4%EC%BB%A4%ED%94%BC" target="_blank" rel="noopener">갱스커피<svg viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.4 8.6L8.6 3.4"/><path d="M4.7 3.4H8.6V7.3"/></svg></a><span class="tag tag-sea">전망</span></div><div class="pd">지대 높은 포토존 카페, 맑은 날 뷰 좋음</div></div></div></div>
+<div class="grp"><div class="grp-h">명소 — 가족·아이와 함께</div><div class="pl"><span class="pic pic-neutral"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="16" r="3.2"/><circle cx="18" cy="16" r="3.2"/><path d="M6 16l4.5-7H15M9 9h5l2.8 7"/></svg></span><div class="pm"><div class="ptop"><a class="pn" href="https://map.naver.com/p/search/%EB%8C%80%EC%B2%9C%20%EC%8A%A4%EC%B9%B4%EC%9D%B4%EB%B0%94%EC%9D%B4%ED%81%AC" target="_blank" rel="noopener">대천 스카이바이크<svg viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.4 8.6L8.6 3.4"/><path d="M4.7 3.4H8.6V7.3"/></svg></a><span class="tag tag-neutral">아이</span></div><div class="pd">해상 레일바이크. 2~4인 2.6~3만 원, 월요일 휴무 · ☎ 041-931-1180</div></div></div><div class="pl"><span class="pic pic-sea"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5.5"/><path d="M12 14.5V21"/></svg></span><div class="pm"><div class="ptop"><a class="pn" href="https://map.naver.com/p/search/%EB%B3%B4%EB%A0%B9%20%EC%A3%BD%EB%8F%84%20%EC%83%81%ED%99%94%EC%9B%90" target="_blank" rel="noopener">죽도 상화원<svg viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.4 8.6L8.6 3.4"/><path d="M4.7 3.4H8.6V7.3"/></svg></a><span class="tag tag-sea">산책</span></div><div class="pd">금·토·일·공휴일 개방. 정원/회랑 산책 5,000~7,000원(30인↑ 단체할인) · ☎ 041-933-4750</div></div></div><div class="pl"><span class="pic pic-neutral"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5.5"/><path d="M12 14.5V21"/></svg></span><div class="pm"><div class="ptop"><a class="pn" href="https://map.naver.com/p/search/%EB%B3%B4%EB%A0%B9%20%EA%B0%9C%ED%99%94%EC%98%88%EC%88%A0%EA%B3%B5%EC%9B%90" target="_blank" rel="noopener">개화예술공원<svg viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.4 8.6L8.6 3.4"/><path d="M4.7 3.4H8.6V7.3"/></svg></a><span class="tag tag-neutral">아이</span></div><div class="pd">조각공원·허브랜드·연못 산책로. 바둑이네동물원 함께</div></div></div><div class="pl"><span class="pic pic-neutral"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3v18"/><path d="M6.5 4h10l-2.2 3.2L16.5 11h-10"/></svg></span><div class="pm"><div class="ptop"><a class="pn" href="https://map.naver.com/p/search/%EB%8C%80%EC%B2%9C%20%EC%A7%9A%ED%8A%B8%EB%9E%99" target="_blank" rel="noopener">대천 짚트랙<svg viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.4 8.6L8.6 3.4"/><path d="M4.7 3.4H8.6V7.3"/></svg></a><span class="tag tag-neutral">액티비티</span></div><div class="pd">1인 18,000 / 미취학 15,000원. ※ 임산부·어린 아이는 제외</div></div></div></div>
+<div class="grp"><div class="grp-h">명소 — 실내 · 우천 대비</div><div class="pl"><span class="pic pic-neutral"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 9.5L12 4l8.5 5.5"/><path d="M6 10v8M10 10v8M14 10v8M18 10v8"/><path d="M3.5 20.5h17"/></svg></span><div class="pm"><div class="ptop"><a class="pn" href="https://map.naver.com/p/search/%EB%B3%B4%EB%A0%B9%EC%84%9D%ED%83%84%EB%B0%95%EB%AC%BC%EA%B4%80" target="_blank" rel="noopener">보령석탄박물관<svg viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.4 8.6L8.6 3.4"/><path d="M4.7 3.4H8.6V7.3"/></svg></a><span class="tag tag-neutral">실내</span></div><div class="pd">어른 2,000 · 어린이 1,000원. 냉풍터널·광부체험 등 아이 교육적, 비 와도 좋음</div></div></div><div class="pl"><span class="pic pic-neutral"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 9.5L12 4l8.5 5.5"/><path d="M6 10v8M10 10v8M14 10v8M18 10v8"/><path d="M3.5 20.5h17"/></svg></span><div class="pm"><div class="ptop"><a class="pn" href="https://map.naver.com/p/search/%EB%B3%B4%EB%A0%B9%20%EA%B0%AF%EB%B2%8C%EC%83%9D%ED%83%9C%EA%B3%BC%ED%95%99%EA%B4%80" target="_blank" rel="noopener">보령박물관 + 갯벌생태과학관<svg viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.4 8.6L8.6 3.4"/><path d="M4.7 3.4H8.6V7.3"/></svg></a><span class="tag tag-neutral">실내</span></div><div class="pd">한 건물에 박물관·갯벌 생태 전시 → 실내 관람</div></div></div><div class="pl"><span class="pic pic-neutral"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 9.5L12 4l8.5 5.5"/><path d="M6 10v8M10 10v8M14 10v8M18 10v8"/><path d="M3.5 20.5h17"/></svg></span><div class="pm"><div class="ptop"><a class="pn" href="https://map.naver.com/p/search/%EB%B3%B4%EB%A0%B9%20%EB%A8%B8%EB%93%9C%ED%85%8C%EB%A7%88%ED%8C%8C%ED%81%AC" target="_blank" rel="noopener">보령머드테마파크<svg viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.4 8.6L8.6 3.4"/><path d="M4.7 3.4H8.6V7.3"/></svg></a><span class="tag tag-neutral">실내</span></div><div class="pd">상설 머드체험·워터파크존(시기별 상이) → 방문 전 운영 확인 · ☎ 041-932-2208</div></div></div></div>
+<div class="grp"><div class="grp-h">명소 — 조금 멀리 (차로 약 30분)</div><div class="pl"><span class="pic pic-sea"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9c2 0 2.5 2 4.5 2S10 9 12 9s2.5 2 4.5 2S19 9 21 9"/><path d="M3 14c2 0 2.5 2 4.5 2S10 14 12 14s2.5 2 4.5 2S19 14 21 14"/></svg></span><div class="pm"><div class="ptop"><a class="pn" href="https://map.naver.com/p/search/%EB%AC%B4%EC%B0%BD%ED%8F%AC%20%EC%8B%A0%EB%B9%84%EC%9D%98%EB%B0%94%EB%8B%B7%EA%B8%B8" target="_blank" rel="noopener">무창포 신비의바닷길<svg viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.4 8.6L8.6 3.4"/><path d="M4.7 3.4H8.6V7.3"/></svg></a><span class="tag tag-sea">자연</span></div><div class="pd">물때 맞으면 갯벌체험. 단, 6월 주간 완전 개방일은 적음 → 물때표 확인</div></div></div><div class="pl"><span class="pic pic-sea"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19l6-9 3.5 5 2.5-3.5L21 19Z"/></svg></span><div class="pm"><div class="ptop"><a class="pn" href="https://map.naver.com/p/search/%EB%B3%B4%EB%A0%B9%20%EC%B6%A9%EC%B2%AD%EC%88%98%EC%98%81%EC%84%B1" target="_blank" rel="noopener">충청수영성 (오천항)<svg viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.4 8.6L8.6 3.4"/><path d="M4.7 3.4H8.6V7.3"/></svg></a><span class="tag tag-sea">전망</span></div><div class="pd">오천항 한눈에 내려다보이는 성곽·전망, 드라이브 코스</div></div></div><div class="pl"><span class="pic pic-sea"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5.5"/><path d="M12 14.5V21"/></svg></span><div class="pm"><div class="ptop"><a class="pn" href="https://map.naver.com/p/search/%EB%B3%B4%EB%A0%B9%20%EC%84%B1%EC%A3%BC%EC%82%B0%EC%9E%90%EC%97%B0%ED%9C%B4%EC%96%91%EB%A6%BC" target="_blank" rel="noopener">성주산 자연휴양림<svg viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.4 8.6L8.6 3.4"/><path d="M4.7 3.4H8.6V7.3"/></svg></a><span class="tag tag-sea">자연</span></div><div class="pd">숲길 산책, 시원한 계곡(여름)</div></div></div></div>
+    <div class="endnote">초코파이 · 2026 1차 여행 안내 · 일정과 요금·운영시간은 현장 상황과 날씨에 따라 달라질 수 있습니다.</div>
+  </section>
+
+</div></body></html>
